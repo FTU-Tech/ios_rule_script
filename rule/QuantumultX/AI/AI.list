@@ -1,0 +1,133 @@
+# ==========================================================
+# 🤖 全球头部 AI 矩阵统一融合直连规则 (Gemini/OpenAI/Claude/Perplexity/Grok/Copilot)
+# 规范去重版 ── 全部强制修改为 DIRECT (直连)
+# ==========================================================
+
+# 1. 🩵 Google Gemini & DeepMind
+HOST,ai.google.dev,DIRECT
+HOST,alkalimakersuite-pa.clients6.google.com,DIRECT
+HOST,makersuite.google.com,DIRECT
+HOST,generativelanguage.googleapis.com,DIRECT
+HOST-SUFFIX,bard.google.com,DIRECT
+HOST-SUFFIX,deepmind.com,DIRECT
+HOST-SUFFIX,deepmind.google,DIRECT
+HOST-SUFFIX,gemini.google.com,DIRECT
+HOST-SUFFIX,generativeai.google,DIRECT
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,DIRECT
+HOST-SUFFIX,aisandbox-pa.googleapis.com,DIRECT
+HOST-SUFFIX,robinfrontend-pa.googleapis.com,DIRECT
+HOST-SUFFIX,apis.google.com,DIRECT
+HOST-KEYWORD,colab,DIRECT
+HOST-KEYWORD,developerprofiles,DIRECT
+HOST-KEYWORD,generativelanguage,DIRECT
+
+# 2. 🖤 OpenAI ChatGPT
+HOST,browser-intake-datadoghq.com,DIRECT
+HOST,chat.openai.com.cdn.cloudflare.net,DIRECT
+HOST,challenges.cloudflare.com,DIRECT
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,DIRECT
+HOST,openaicomproductionae4b.blob.core.windows.net,DIRECT
+HOST,production-openaicom-storage.azureedge.net,DIRECT
+HOST,static.cloudflareinsights.com,DIRECT
+HOST-SUFFIX,ai.com,DIRECT
+HOST-SUFFIX,algolia.net,DIRECT
+HOST-SUFFIX,api.statsig.com,DIRECT
+HOST-SUFFIX,arkoselabs.com,DIRECT
+HOST-SUFFIX,auth0.com,DIRECT
+HOST-SUFFIX,chat.com,DIRECT
+HOST-SUFFIX,chatgpt.com,DIRECT
+HOST-SUFFIX,chatgpt.livekit.cloud,DIRECT
+HOST-SUFFIX,featuregates.org,DIRECT
+HOST-SUFFIX,host.livekit.cloud,DIRECT
+HOST-SUFFIX,identrust.com,DIRECT
+HOST-SUFFIX,intercom.io,DIRECT
+HOST-SUFFIX,intercomcdn.com,DIRECT
+HOST-SUFFIX,launchdarkly.com,DIRECT
+HOST-SUFFIX,oaistatic.com,DIRECT
+HOST-SUFFIX,oaiusercontent.com,DIRECT
+HOST-SUFFIX,observeit.net,DIRECT
+HOST-SUFFIX,openai.com,DIRECT
+HOST-SUFFIX,openaiapi-site.azureedge.net,DIRECT
+HOST-SUFFIX,openaicom.imgix.net,DIRECT
+HOST-SUFFIX,segment.io,DIRECT
+HOST-SUFFIX,sentry.io,DIRECT
+HOST-SUFFIX,sora.com,DIRECT
+HOST-SUFFIX,statsigapi.net,DIRECT
+HOST-SUFFIX,stripe.com,DIRECT
+HOST-SUFFIX,turn.livekit.cloud,DIRECT
+HOST-KEYWORD,openai,DIRECT
+IP-CIDR,24.199.123.28/32,DIRECT
+IP-CIDR,64.23.132.171/32,DIRECT
+IP-ASN,20473,DIRECT
+
+# 3. 🧡 Anthropic Claude
+# Google 登录授权（防 IP 不一致）
+HOST-SUFFIX,accounts.google.com,DIRECT
+HOST-SUFFIX,oauth2.googleapis.com,DIRECT
+HOST-SUFFIX,apis.google.com,DIRECT
+
+# Claude / Anthropic 核心与全量域名
+HOST-SUFFIX,claude.ai,DIRECT
+HOST-SUFFIX,anthropic.com,DIRECT
+HOST-SUFFIX,claude.com,DIRECT
+HOST-SUFFIX,claudeusercontent.com,DIRECT
+HOST-SUFFIX,claude.app,DIRECT
+HOST-SUFFIX,claudemcpcontent.com,DIRECT
+HOST-SUFFIX,clau.de,DIRECT
+HOST-SUFFIX,claudemcclient.com,DIRECT
+HOST-SUFFIX,intercom.io,DIRECT
+HOST-SUFFIX,intercomcdn.com,DIRECT
+HOST-SUFFIX,intercomassets.com,DIRECT
+HOST-SUFFIX,intercom-messenger.com,DIRECT
+HOST-SUFFIX,siftscience.com,DIRECT
+HOST-SUFFIX,claude.dev,DIRECT
+HOST-SUFFIX,claude.site,DIRECT
+HOST-SUFFIX,claudeacademy.com,DIRECT
+HOST-SUFFIX,claude.new,DIRECT
+HOST-SUFFIX,ant.dev,DIRECT
+HOST-SUFFIX,anthropic.team,DIRECT
+HOST-SUFFIX,antspace.dev,DIRECT
+HOST-SUFFIX,chatbotclaude.com,DIRECT
+HOST-SUFFIX,claudepages.dev,DIRECT
+HOST-SUFFIX,claudestudio.com,DIRECT
+HOST-SUFFIX,us5.datadoghq.com,DIRECT
+HOST-SUFFIX,browser-intake-us5-datadoghq.com,DIRECT
+HOST-SUFFIX,r.stripe.com,DIRECT
+HOST-SUFFIX,us.sentry.io,DIRECT
+HOST-SUFFIX,fcmtoken.googleapis.com,DIRECT
+HOST-SUFFIX,servd-anthropic-website.b-cdn.net,DIRECT
+HOST-SUFFIX,anthropic.auth.com,DIRECT
+HOST-SUFFIX,anthropic-com.ghost.io,DIRECT
+HOST-SUFFIX,anthropic.com.cdn.cloudflare.net,DIRECT
+
+# 人机验证 / KYC / 统计
+HOST-SUFFIX,hcaptcha.com,DIRECT
+HOST-SUFFIX,challenges.cloudflare.com,DIRECT
+HOST-SUFFIX,withpersona.com,DIRECT
+HOST-SUFFIX,yoti.com,DIRECT
+HOST-SUFFIX,statsigapi.net,DIRECT
+HOST-SUFFIX,statsig.com,DIRECT
+HOST-SUFFIX,featuregates.org,DIRECT
+HOST-SUFFIX,cdn.usefathom.com,DIRECT
+
+# 官方 IP 段
+IP-CIDR,34.8.0.0/16,DIRECT,no-resolve
+IP-CIDR,160.79.104.0/21,DIRECT,no-resolve
+IP-CIDR,153.61.208.0/20,DIRECT,no-resolve
+
+
+
+# 4. 💚 Perplexity AI
+HOST-SUFFIX,perplexity.ai,DIRECT
+HOST-SUFFIX,pplx.ai,DIRECT
+
+# 5. 🩵 微软 Microsoft Copilot
+HOST,copilot.microsoft.com,DIRECT
+HOST-SUFFIX,chorus.sh,DIRECT
+
+# 6. 🖤 埃隆马斯克 Grok (X.ai)
+HOST-SUFFIX,x.ai,DIRECT
+HOST-SUFFIX,grok.com,DIRECT
+
+# 7. 🧡othen
+HOST-SUFFIX,nuancelabs.ai,DIRECT
